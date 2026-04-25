@@ -1,0 +1,13 @@
+# ── Pipeline Parallel 2-GPU overrides ──
+# Inherits from base.yaml; only strategy-specific values here.
+
+strategy: "pipeline_2gpu"
+gpu_count: 2
+
+# Same layer split as model parallel
+split_point: 6
+
+# Number of microbatches per minibatch.
+# With batch_size=64 and num_microbatches=4, each microbatch is 16 samples.
+# More microbatches = better pipeline fill but more scheduling overhead.
+num_microbatches: 4

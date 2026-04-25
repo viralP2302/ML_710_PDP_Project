@@ -1,0 +1,9 @@
+# ── DDP 2-GPU overrides ──
+# Inherits from base.yaml; only strategy-specific values here.
+
+strategy: "ddp_2gpu"
+gpu_count: 2
+
+# Keep same per-GPU batch size so effective batch = 2 * 128 = 256.
+# This is the standard DDP comparison: same per-GPU work, higher aggregate throughput.
+batch_size: 128

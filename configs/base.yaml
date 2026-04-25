@@ -1,0 +1,40 @@
+# ── Shared configuration for all experiments ──
+# Experiment scripts load this as the base config.
+
+# Model
+model_name: "deit_tiny_patch16_224"
+pretrained: false
+num_classes: 100
+
+# Dataset
+dataset: "cifar100"
+data_root: "./data"
+image_size: 224
+
+# Training
+epochs: 10
+optimizer: "adamw"
+lr: 0.0005
+weight_decay: 0.05
+scheduler: "cosine"
+label_smoothing: 0.1
+gradient_accumulation_steps: 1
+batch_size: 64           # per-GPU (safe for shared-cluster CPU RAM limits)
+num_workers: 2           # keep low; SLURM default mem is limited
+
+# Precision
+precision: "bf16"
+
+# Reproducibility
+seed: 42
+seeds: [42, 43, 44]
+
+# Warmup
+warmup_steps: 20
+
+# Output
+output_dir: "./outputs"
+save_checkpoint: true
+
+# Display
+show_progress: true

@@ -1,0 +1,10 @@
+torch
+torchvision
+torchaudio
+timm
+wandb
+matplotlib
+pandas
+scikit-learn
+pyyaml
+tqdm

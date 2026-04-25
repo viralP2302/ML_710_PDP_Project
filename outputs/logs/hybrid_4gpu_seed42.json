@@ -1,0 +1,116 @@
+{
+  "strategy": "hybrid_4gpu",
+  "seed": 42,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 4.206090400769161,
+      "val_loss": 3.956758499145508,
+      "val_accuracy_top1": 0.11339999735355377,
+      "throughput_samples_per_sec": 1789.918212890625,
+      "throughput_steps_per_sec": 14.03365175061887,
+      "time_per_epoch_sec": 27.790343306958675,
+      "peak_gpu_memory_mb": 1239.529296875,
+      "gpu_utilization_avg": 18.701992753623188
+    },
+    {
+      "epoch": 2,
+      "train_loss": 3.8271348583392606,
+      "val_loss": 3.6918721199035645,
+      "val_accuracy_top1": 0.17239999771118164,
+      "throughput_samples_per_sec": 2123.578125,
+      "throughput_steps_per_sec": 17.127450426628535,
+      "time_per_epoch_sec": 22.770464388187975,
+      "peak_gpu_memory_mb": 1255.78076171875,
+      "gpu_utilization_avg": 19.99078947368421
+    },
+    {
+      "epoch": 3,
+      "train_loss": 3.6278896923248585,
+      "val_loss": 3.5742506980895996,
+      "val_accuracy_top1": 0.19789999723434448,
+      "throughput_samples_per_sec": 2184.9248046875,
+      "throughput_steps_per_sec": 17.793739576124267,
+      "time_per_epoch_sec": 21.917821059003472,
+      "peak_gpu_memory_mb": 1255.78076171875,
+      "gpu_utilization_avg": 20.05
+    },
+    {
+      "epoch": 4,
+      "train_loss": 3.4874803258822515,
+      "val_loss": 3.47713565826416,
+      "val_accuracy_top1": 0.21935001015663147,
+      "throughput_samples_per_sec": 2135.54296875,
+      "throughput_steps_per_sec": 17.079797481770626,
+      "time_per_epoch_sec": 22.833994396962225,
+      "peak_gpu_memory_mb": 1255.78076171875,
+      "gpu_utilization_avg": 19.9
+    },
+    {
+      "epoch": 5,
+      "train_loss": 3.3627080121101476,
+      "val_loss": 3.337090015411377,
+      "val_accuracy_top1": 0.2563999891281128,
+      "throughput_samples_per_sec": 2164.49658203125,
+      "throughput_steps_per_sec": 17.27814394296432,
+      "time_per_epoch_sec": 22.571868904866278,
+      "peak_gpu_memory_mb": 1255.78076171875,
+      "gpu_utilization_avg": 20.225
+    },
+    {
+      "epoch": 6,
+      "train_loss": 3.23543589695906,
+      "val_loss": 3.253007411956787,
+      "val_accuracy_top1": 0.27584999799728394,
+      "throughput_samples_per_sec": 2167.357421875,
+      "throughput_steps_per_sec": 17.383219177346845,
+      "time_per_epoch_sec": 22.435430170968175,
+      "peak_gpu_memory_mb": 1255.78076171875,
+      "gpu_utilization_avg": 20.450000000000003
+    },
+    {
+      "epoch": 7,
+      "train_loss": 3.1267117625627763,
+      "val_loss": 3.1825904846191406,
+      "val_accuracy_top1": 0.2919999957084656,
+      "throughput_samples_per_sec": 2161.0634765625,
+      "throughput_steps_per_sec": 17.30579906397622,
+      "time_per_epoch_sec": 22.5357984660659,
+      "peak_gpu_memory_mb": 1255.78076171875,
+      "gpu_utilization_avg": 20.033834586466163
+    },
+    {
+      "epoch": 8,
+      "train_loss": 3.010286994622304,
+      "val_loss": 3.1305932998657227,
+      "val_accuracy_top1": 0.30435001850128174,
+      "throughput_samples_per_sec": 2140.3603515625,
+      "throughput_steps_per_sec": 17.103783271811484,
+      "time_per_epoch_sec": 22.801972744986415,
+      "peak_gpu_memory_mb": 1255.78076171875,
+      "gpu_utilization_avg": 15.380952380952381
+    },
+    {
+      "epoch": 9,
+      "train_loss": 2.9528182686903537,
+      "val_loss": 3.0986764430999756,
+      "val_accuracy_top1": 0.3147500157356262,
+      "throughput_samples_per_sec": 2190.9072265625,
+      "throughput_steps_per_sec": 17.771184996614863,
+      "time_per_epoch_sec": 21.94563840702176,
+      "peak_gpu_memory_mb": 1255.78076171875,
+      "gpu_utilization_avg": 19.426190476190477
+    },
+    {
+      "epoch": 10,
+      "train_loss": 2.9099758715201647,
+      "val_loss": 3.093691825866699,
+      "val_accuracy_top1": 0.31450000405311584,
+      "throughput_samples_per_sec": 2072.900634765625,
+      "throughput_steps_per_sec": 17.088225863998908,
+      "time_per_epoch_sec": 22.822732043918222,
+      "peak_gpu_memory_mb": 1255.78076171875,
+      "gpu_utilization_avg": 19.714285714285715
+    }
+  ]
+}

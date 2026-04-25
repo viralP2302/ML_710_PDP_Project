@@ -1,0 +1,9 @@
+# ── Model Parallel 2-GPU overrides ──
+# Inherits from base.yaml; only strategy-specific values here.
+
+strategy: "model_parallel_2gpu"
+gpu_count: 2
+
+# Block split point: blocks[0:6] on cuda:0, blocks[6:12] on cuda:1.
+# DeiT-Tiny has 12 blocks, so split_point=6 gives an even 6/6 partition.
+split_point: 6

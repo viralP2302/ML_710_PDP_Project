@@ -1,0 +1,15 @@
+# ── Hybrid 4-GPU overrides ──
+# Two 2-GPU pipeline replicas with DDP across replicas.
+#   Pipeline replica 0: GPU 0 (stage 0) + GPU 1 (stage 1)
+#   Pipeline replica 1: GPU 2 (stage 0) + GPU 3 (stage 1)
+# Gradients are synchronized across replicas via DDP-style all-reduce.
+
+strategy: "hybrid_4gpu"
+gpu_count: 4
+
+# Pipeline config (same split as Exp 2/3)
+split_point: 6
+num_microbatches: 4
+
+# Number of pipeline replicas (each uses 2 GPUs)
+num_replicas: 2
